@@ -1,0 +1,6 @@
+name: StormAIGems
+version: 1.0
+main: com.stormai.plugin.Main
+api-version: 1.21
+description: Players receive a random gem with special abilities when they join
+authors: [StormAI]
